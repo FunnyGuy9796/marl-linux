@@ -1,5 +1,5 @@
 #!/bin/bash
-# ~/dotfiles/setup.sh
+# ~/marl/setup.sh
 # Bootstraps a minimal Fedora install into a bare Hyprland + Quickshell setup.
 # No display manager: Hyprland is launched from a TTY login shell.
 
@@ -71,15 +71,15 @@ sudo systemctl set-default multi-user.target
 
 echo "== Linking configs =="
 mkdir -p ~/.config/hypr ~/.config/quickshell
-ln -sf ~/dotfiles/hypr/hyprland.lua ~/.config/hypr/hyprland.lua
-ln -sf ~/dotfiles/hypr/hyprlock.conf ~/.config/hypr/hyprlock.conf
-ln -sf ~/dotfiles/hypr/hypridle.conf ~/.config/hypr/hypridle.conf
-ln -sf ~/dotfiles/hypr/wallpaper.jpg ~/.config/hypr/wallpaper.jpg
-ln -sf ~/dotfiles/quickshell/shell.qml ~/.config/quickshell/shell.qml
+ln -sf ~/marl/hypr/hyprland.lua ~/.config/hypr/hyprland.lua
+ln -sf ~/marl/hypr/hyprlock.conf ~/.config/hypr/hyprlock.conf
+ln -sf ~/marl/hypr/hypridle.conf ~/.config/hypr/hypridle.conf
+ln -sf ~/marl/hypr/wallpaper.jpg ~/.config/hypr/wallpaper.jpg
+ln -sf ~/marl/quickshell/shell.qml ~/.config/quickshell/shell.qml
 
 echo "== Setting dark theme defaults =="
 # GTK env var covers most GTK3/GTK4 apps immediately.
-if ! grep -q "GTK_THEME" ~/dotfiles/hypr/hyprland.lua 2>/dev/null; then
+if ! grep -q "GTK_THEME" ~/marl/hypr/hyprland.lua 2>/dev/null; then
     echo "NOTE: add 'hl.env(\"GTK_THEME\", \"Adwaita:dark\")' to hyprland.lua manually if not already present."
 fi
 

@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=marl-greeter
+Description=Theme for SDDM on Marl Linux
+Author=Christopher
+Copyright=2026
+License=GPLv3
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Font=JetBrainsMono Nerd Font
